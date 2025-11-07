@@ -1,0 +1,55 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Favorite Spotify Songs - Rank Your Playlist</title>
+    <link href="css/style.css" type="text/css" rel="stylesheet">
+    <link href="css/meyer.css" type="text/css" rel="stylesheet">
+    <meta charset="utf-8">
+  </head>
+  <body style="background-color:#F0F0F0">
+    <div id="app">
+      <h1>🎵 Rank Your Spotify Playlist</h1>
+
+      <div id="upload-section">
+        <p>Upload your Spotify playlist CSV file to begin:</p>
+        <input type="file" id="file-input" accept=".csv" />
+      </div>
+
+      <div id="album-art-progress" style="display:none; margin-top: 10px; width: 100%; background: #ddd; height: 20px; border-radius: 10px;">
+  <div id="album-art-progress-fill" style="width: 0%; height: 100%; background: #4caf50; border-radius: 10px;"></div>
+</div>
+
+
+      <div id="comparison-area" class="hidden">
+        <p>Which song do you prefer?</p>
+        <div id="choices">
+          <button id="song1" class="song-choice"></button>
+          <span>vs</span>
+          <button id="song2" class="song-choice"></button>
+        </div>
+        <p><span id="progress"></span></p>
+        <button id="undo" disabled>Undo</button>
+        <button id="reset">Reset</button>
+      </div>
+
+<p><span id="progress"></span></p>
+<div id="progress-bar">
+  <div id="progress-bar-fill"></div>
+</div>
+
+
+      <div id="results" class="hidden">
+        <h2>Your Song Ranking</h2>
+        <table id="ranking-table">
+          <thead>
+            <tr><th>Rank</th><th>Song</th><th>Artist</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+        <button id="download">Download Results (CSV)</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
